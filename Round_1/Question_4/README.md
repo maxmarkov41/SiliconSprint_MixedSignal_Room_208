@@ -27,7 +27,10 @@ The judge circuit in [`Room_208_Q4.asc`](Room_208_Q4.asc) uses 3 `UniversalOpAmp
 
 ---
 
-## Reference Diagrams
+## Schematic & Reference Diagrams
+
+### Schematic
+![Q4 Schematic](Assets/Room_208_Q4_schematic.png)
 
 | Block Diagram | Target Output |
 | :---: | :---: |
@@ -37,5 +40,6 @@ The judge circuit in [`Room_208_Q4.asc`](Room_208_Q4.asc) uses 3 `UniversalOpAmp
 
 ## Files Included
 - [`Room_208_Q4.asc`](Room_208_Q4.asc) — LTspice schematic with SAR brain test bench and judge circuit
+- [`Assets/Room_208_Q4_schematic.png`](Assets/Room_208_Q4_schematic.png) — LTspice schematic screenshot
 - [`Q4_problem_statement.pdf`](Q4_problem_statement.pdf), [`Q4_block_diagram.png`](Q4_block_diagram.png), [`Q4_target_output.png`](Q4_target_output.png) — Reference specifications
 

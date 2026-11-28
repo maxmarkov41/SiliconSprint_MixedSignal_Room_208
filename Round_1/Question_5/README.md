@@ -26,7 +26,10 @@ In [`Room_208_Q5.asc`](Room_208_Q5.asc), 6 `UniversalOpAmp2` op-amps are used ac
 ## Output & Verification
 
 - Transient simulation completed over `0.75 s` (`62.264 s` elapsed in [`Room_208_Q5.log`](Room_208_Q5.log)), producing [`Room_208_Q5_out.wav`](Room_208_Q5_out.wav).
-- **Output Screenshot (`V(sig)` vs `V(out)`):** *Pending screenshot (`Room_208_Q5.png`).*
+- **Waveform Screenshot (`V(sig)` vs `V(out)`):** *Pending waveform screenshot (`Room_208_Q5.png`).*
+
+### Schematic
+![Q5 Schematic](Assets/Room_208_Q5_schematic.png)
 
 ### Reference Diagrams
 
@@ -38,6 +41,7 @@ In [`Room_208_Q5.asc`](Room_208_Q5.asc), 6 `UniversalOpAmp2` op-amps are used ac
 
 ## Files Included
 - [`Room_208_Q5.asc`](Room_208_Q5.asc) — LTspice schematic
+- [`Assets/Room_208_Q5_schematic.png`](Assets/Room_208_Q5_schematic.png) — LTspice schematic screenshot
 - [`Room_208_Q5_out.wav`](Room_208_Q5_out.wav) — Reconstructed output audio
 - [`practice.wav`](practice.wav) — Input test audio required by `VSIG`
 - [`Room_208_Q5.log`](Room_208_Q5.log), [`Room_208_Q5.net`](Room_208_Q5.net), [`Room_208_Q5.op.raw`](Room_208_Q5.op.raw), [`Room_208_Q5.plt`](Room_208_Q5.plt) — Simulation output & plot configuration files
