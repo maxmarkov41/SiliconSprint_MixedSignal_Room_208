@@ -14,11 +14,13 @@ Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across *
 │   ├── Question_1/   # 4-bit DAC
 │   ├── Question_2/   # 6-bit Bipolar DAC
 │   ├── Question_3/   # 3-bit Flash ADC
-│   └── Question_4/   # 6-bit SAR ADC
+│   ├── Question_4/   # 6-bit SAR ADC
+│   └── Question_5/   # Song Loop (ADC -> DAC -> Sound)
 └── Round_2/
     ├── Question_1/   # Look Closer (Spectrogram)
     ├── Question_2/   # Backwards (Audio Reversal)
     ├── Question_3/   # Hex Painter (Dual 4-bit DAC XY Plot)
+    ├── Question_4/   # Octal Meter (3-bit Flash ADC Decoding)
     └── Question_5/   # Bipolar Beacon (6-bit Bipolar DAC Morse Audio)
 ```
 
@@ -32,6 +34,7 @@ Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across *
 | **Question 2** | 6-bit Bipolar DAC | Two 3-bit weighted-summer banks + VREF offset summing stage (3 op-amps, E24 resistors) | [`Room_208_Q2.asc`](Round_1/Question_2/Room_208_Q2.asc) | [README](Round_1/Question_2/README.md) |
 | **Question 3** | 3-bit Flash ADC | 8× 10 kΩ resistor ladder + 7 open-loop `UniversalOpAmp2` comparators | [`Room_208_Q3.asc`](Round_1/Question_3/Room_208_Q3.asc) | [README](Round_1/Question_3/README.md) |
 | **Question 4** | 6-bit SAR ADC | Binary-weighted guess DAC + level shifter + comparator judge (3 op-amps, E24 resistors) | [`Room_208_Q4.asc`](Round_1/Question_4/Room_208_Q4.asc) | [README](Round_1/Question_4/README.md) |
+| **Question 5** | Song Loop | Q4 6-bit SAR ADC + Q2 6-bit bipolar DAC loop (`practice.wav` $\rightarrow$ `out.wav`, 6 op-amps) | [`Room_208_Q5.asc`](Round_1/Question_5/Room_208_Q5.asc) | [README](Round_1/Question_5/README.md) |
 
 ---
 
@@ -42,6 +45,7 @@ Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across *
 | **Question 1** | Look Closer | Spectrogram inspection of `hiss.wav` (2–6 kHz band) | `BV{SP3CTRUM}` | [README](Round_2/Question_1/README.md) |
 | **Question 2** | Backwards | Audio reversal of `voice.wav` in Audacity | `BV{TIME_FLI}` | [README](Round_2/Question_2/README.md) |
 | **Question 3** | Hex Painter | Two Q1 4-bit DACs plotting `V(outy)` vs `V(outx)` | `BV{NEAT_WAVE}` | [README](Round_2/Question_3/README.md) |
+| **Question 4** | Octal Meter | Q3 3-bit Flash ADC decoding `meter.txt` octal ASCII stream | `BV{0CT4L_R34D}` | [README](Round_2/Question_4/README.md) |
 | **Question 5** | Bipolar Beacon | Q2 6-bit bipolar DAC generating `beacon_out.wav` Morse audio | `BV{S1XBIT}` | [README](Round_2/Question_5/README.md) |
 
 ---

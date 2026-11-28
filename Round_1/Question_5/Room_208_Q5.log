@@ -1,0 +1,16 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Sanath\Documents\BitsVolts_Questions (3)\BitsVolts_Questions\Round1\Q5\Q5_template.net
+Start Time: Sat Nov 28 15:46:38 2026
+solver = Normal
+Maximum thread count: 14
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 62.264 seconds.
+Total iterations: 8580922
+
+Files loaded:
+C:\Users\Sanath\Documents\BitsVolts_Questions (3)\BitsVolts_Questions\Round1\Q5\Q5_template.net
+C:\Users\Sanath\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
