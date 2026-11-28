@@ -1,7 +1,7 @@
 # Round 1 — Question 5: Song Loop (Sound → ADC → DAC → Sound)
 
 ## Objective
-Connect the 6-bit SAR ADC (Question 4) and 6-bit Bipolar DAC (Question 2) in LTspice to digitize an audio input (`practice.wav` on node `SIG`, `0.75 s` at `8000` conversions/s) into 6-bit codes `B0–B5` and reconstruct the analog output `OUT` (exported via `.wave out.wav 16 48000 V(out)`).
+Connect the 6-bit SAR ADC (Question 4) and 6-bit Bipolar DAC (Question 2) in LTspice to digitize an audio input (`practice.wav` on node `SIG`, `0.75 s` at `8000` conversions/s) into 6-bit codes `B0–B5` and reconstruct the analog output `OUT` (exported via `.wave Room_208_Q5_out.wav 16 48000 V(out)`).
 
 - **Allowed parts:** Standard **E24 resistors**, capacitors, and up to 6 `UniversalOpAmp2` op-amps powered by `VCC = +5 V` and `VEE = -5 V`.
 - **Output constraint:** `OUT` drives `RLOAD1 = 10 kΩ` and must stay within `±1 V` to prevent clipping in the output `.wav` file.
@@ -26,7 +26,9 @@ In [`Room_208_Q5.asc`](Room_208_Q5.asc), 6 `UniversalOpAmp2` op-amps are used ac
 ## Output & Verification
 
 - Transient simulation completed over `0.75 s` (`62.264 s` elapsed in [`Room_208_Q5.log`](Room_208_Q5.log)), producing [`Room_208_Q5_out.wav`](Room_208_Q5_out.wav).
-- **Waveform Screenshot (`V(sig)` vs `V(out)`):** *Pending waveform screenshot (`Room_208_Q5.png`).*
+
+### Output Waveform (`V(out)`)
+![Q5 Output Waveform](Room_208_Q5.png)
 
 ### Schematic
 ![Q5 Schematic](Assets/Room_208_Q5_schematic.png)
@@ -41,6 +43,7 @@ In [`Room_208_Q5.asc`](Room_208_Q5.asc), 6 `UniversalOpAmp2` op-amps are used ac
 
 ## Files Included
 - [`Room_208_Q5.asc`](Room_208_Q5.asc) — LTspice schematic
+- [`Room_208_Q5.png`](Room_208_Q5.png) — Output waveform screenshot
 - [`Assets/Room_208_Q5_schematic.png`](Assets/Room_208_Q5_schematic.png) — LTspice schematic screenshot
 - [`Room_208_Q5_out.wav`](Room_208_Q5_out.wav) — Reconstructed output audio
 - [`practice.wav`](practice.wav) — Input test audio required by `VSIG`

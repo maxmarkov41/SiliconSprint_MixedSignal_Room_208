@@ -27,7 +27,14 @@ The judge circuit in [`Room_208_Q4.asc`](Room_208_Q4.asc) uses 3 `UniversalOpAmp
 
 ---
 
-## Schematic & Reference Diagrams
+## Output & Verification
+
+The comparator output switches between approximately `-5 V` and `+5 V` as the held input crosses the SAR guess voltage.
+
+### Comparator Output (`V(cmp)`)
+![Q4 Comparator Output](Room_208_Q4.png)
+
+### Schematic & Reference Diagrams
 
 ### Schematic
 ![Q4 Schematic](Assets/Room_208_Q4_schematic.png)
@@ -40,6 +47,7 @@ The judge circuit in [`Room_208_Q4.asc`](Room_208_Q4.asc) uses 3 `UniversalOpAmp
 
 ## Files Included
 - [`Room_208_Q4.asc`](Room_208_Q4.asc) — LTspice schematic with SAR brain test bench and judge circuit
+- [`Room_208_Q4.png`](Room_208_Q4.png) — Comparator output waveform
 - [`Assets/Room_208_Q4_schematic.png`](Assets/Room_208_Q4_schematic.png) — LTspice schematic screenshot
 - [`Q4_problem_statement.pdf`](Q4_problem_statement.pdf), [`Q4_block_diagram.png`](Q4_block_diagram.png), [`Q4_target_output.png`](Q4_target_output.png) — Reference specifications
 
