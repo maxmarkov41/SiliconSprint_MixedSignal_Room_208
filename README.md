@@ -21,7 +21,8 @@ Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across *
     ├── Question_2/   # Backwards (Audio Reversal)
     ├── Question_3/   # Hex Painter (Dual 4-bit DAC XY Plot)
     ├── Question_4/   # Octal Meter (3-bit Flash ADC Decoding)
-    └── Question_5/   # Bipolar Beacon (6-bit Bipolar DAC Morse Audio)
+    ├── Question_5/   # Bipolar Beacon (6-bit Bipolar DAC Morse Audio)
+    └── Question_6/   # Song Loop (ADC/DAC Audio Spectrogram)
 ```
 
 ---
@@ -47,6 +48,7 @@ Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across *
 | **Question 3** | Hex Painter | Two Q1 4-bit DACs plotting `V(outy)` vs `V(outx)` | `BV{NEAT_WAVE}` | [README](Round_2/Question_3/README.md) |
 | **Question 4** | Octal Meter | Q3 3-bit Flash ADC decoding `meter.txt` octal ASCII stream | `BV{0CT4L_R34D}` | [README](Round_2/Question_4/README.md) |
 | **Question 5** | Bipolar Beacon | Q2 6-bit bipolar DAC generating `beacon_out.wav` Morse audio | `BV{S1XBIT}` | [README](Round_2/Question_5/README.md) |
+| **Question 6** | Song Loop | Q5 ADC/DAC chain processing `song.wav`; spectrogram decoding | `BV{WRAP4K}` | [README](Round_2/Question_6/README.md) |
 
 ---
 
