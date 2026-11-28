@@ -25,14 +25,15 @@ Design a 3-bit Flash (Parallel) ADC in LTspice using only **E24 resistors** and 
 ## Output & Verification
 
 ### Schematic
-![Q3 Schematic](<Assets/Screenshot 2026-11-28 at 13.58.48.png>)
+![Q3 Schematic](Assets/Room_208_Q3_schematic.png)
 
 ### Output Waveforms (`V(t1)` – `V(t7)` vs `V(vin)`)
-![Q3 Comparator Waveforms](<Assets/Screenshot 2026-11-28 133924.png>)
+![Q3 Comparator Waveforms](Room_208_Q3.png)
 
 ---
 
 ## Files Included
-- [`Q3_template.asc`](Q3_template.asc) — LTspice schematic
-- [`Q3_template.plt`](Q3_template.plt) — LTspice waveform plot configuration
+- [`Room_208_Q3.asc`](Room_208_Q3.asc) — LTspice schematic
+- [`Room_208_Q3.png`](Room_208_Q3.png) — Output waveform screenshot
+- [`Room_208_Q3.plt`](Room_208_Q3.plt) — LTspice waveform plot configuration
 - [`Q3_problem_statement.pdf`](Q3_problem_statement.pdf), [`Q3_block_diagram.png`](Q3_block_diagram.png), [`Q3_target_output.png`](Q3_target_output.png) — Reference specifications

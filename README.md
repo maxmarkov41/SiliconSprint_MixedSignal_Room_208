@@ -28,10 +28,10 @@ Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across *
 
 | Question | Title | Architecture Summary | Simulation File | Documentation |
 | :--- | :--- | :--- | :--- | :--- |
-| **Question 1** | 4-bit DAC | Binary-weighted inverting summer + unity-gain inverter (2 op-amps, E24 resistors) | [`Q1_template.asc`](Round_1/Question_1/Q1_template.asc) | [README](Round_1/Question_1/README.md) |
-| **Question 2** | 6-bit Bipolar DAC | Two 3-bit weighted-summer banks + VREF offset summing stage (3 op-amps, E24 resistors) | [`Q2_template.asc`](Round_1/Question_2/Q2_template.asc) | [README](Round_1/Question_2/README.md) |
-| **Question 3** | 3-bit Flash ADC | 8× 10 kΩ resistor ladder + 7 open-loop `UniversalOpAmp2` comparators | [`Q3_template.asc`](Round_1/Question_3/Q3_template.asc) | [README](Round_1/Question_3/README.md) |
-| **Question 4** | 6-bit SAR ADC | Binary-weighted guess DAC + level shifter + comparator judge (3 op-amps, E24 resistors) | [`Q4_template.asc`](Round_1/Question_4/Q4_template.asc) | [README](Round_1/Question_4/README.md) |
+| **Question 1** | 4-bit DAC | Binary-weighted inverting summer + unity-gain inverter (2 op-amps, E24 resistors) | [`Room_208_Q1.asc`](Round_1/Question_1/Room_208_Q1.asc) | [README](Round_1/Question_1/README.md) |
+| **Question 2** | 6-bit Bipolar DAC | Two 3-bit weighted-summer banks + VREF offset summing stage (3 op-amps, E24 resistors) | [`Room_208_Q2.asc`](Round_1/Question_2/Room_208_Q2.asc) | [README](Round_1/Question_2/README.md) |
+| **Question 3** | 3-bit Flash ADC | 8× 10 kΩ resistor ladder + 7 open-loop `UniversalOpAmp2` comparators | [`Room_208_Q3.asc`](Round_1/Question_3/Room_208_Q3.asc) | [README](Round_1/Question_3/README.md) |
+| **Question 4** | 6-bit SAR ADC | Binary-weighted guess DAC + level shifter + comparator judge (3 op-amps, E24 resistors) | [`Room_208_Q4.asc`](Round_1/Question_4/Room_208_Q4.asc) | [README](Round_1/Question_4/README.md) |
 
 ---
 

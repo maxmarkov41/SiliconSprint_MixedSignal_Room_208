@@ -28,19 +28,20 @@ The circuit uses a two-stage op-amp architecture:
 
 ## Output & Verification
 
-From [`Q1_template.log`](Q1_template.log), all 16 codes match the target values (`0.0000 V` at code 0 to `2.99999 V` at code 15):
+From [`Room_208_Q1.log`](Room_208_Q1.log), all 16 codes match the target values (`0.0000 V` at code 0 to `2.99999 V` at code 15):
 
 - `c0`: `0 V` · `c1`: `0.20000 V` · `c4`: `0.80000 V` · `c8`: `1.59999 V` · `c12`: `2.39999 V` · `c15`: `2.99999 V`
 
 ### Schematic
-![Q1 Schematic](<Assets/Screenshot 2026-11-28 at 13.35.24.png>)
+![Q1 Schematic](Assets/Room_208_Q1_schematic.png)
 
 ### Output Waveform (`V(out)`)
-![Q1 Output Staircase](<Assets/Screenshot 2026-11-28 at 13.35.02.png>)
+![Q1 Output Staircase](Room_208_Q1.png)
 
 ---
 
 ## Files Included
-- [`Q1_template.asc`](Q1_template.asc) — LTspice schematic
-- [`Q1_template.log`](Q1_template.log), [`Q1_template.raw`](Q1_template.raw), [`Q1_template.op.raw`](Q1_template.op.raw), [`Q1_template.db`](Q1_template.db) — Simulation output files
+- [`Room_208_Q1.asc`](Room_208_Q1.asc) — LTspice schematic
+- [`Room_208_Q1.png`](Room_208_Q1.png) — Output staircase screenshot
+- [`Room_208_Q1.log`](Room_208_Q1.log), [`Room_208_Q1.raw`](Room_208_Q1.raw), [`Room_208_Q1.op.raw`](Room_208_Q1.op.raw), [`Room_208_Q1.db`](Room_208_Q1.db) — Simulation output files
 - [`Q1_problem_statement.pdf`](Q1_problem_statement.pdf), [`Q1_block_diagram.png`](Q1_block_diagram.png), [`Q1_target_output.png`](Q1_target_output.png) — Reference specifications

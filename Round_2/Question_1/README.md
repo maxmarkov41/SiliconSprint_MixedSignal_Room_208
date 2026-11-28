@@ -16,11 +16,12 @@
 ---
 
 ## Output Screenshot
-![Look Closer Spectrogram](<Assets/Screenshot 2026-11-28 at 01.34.32.png>)
+![Look Closer Spectrogram](Room_208_look_closer.png)
 
 ---
 
 ## Files Included
 - [`hiss.wav`](hiss.wav) — Challenge input audio
 - [`README.txt`](README.txt) — Original challenge instructions
-- [`Assets/Screenshot 2026-11-28 at 01.34.32.png`](<Assets/Screenshot 2026-11-28 at 01.34.32.png>) — Spectrogram revealing the flag
+- [`Room_208_look_closer.png`](Room_208_look_closer.png) — Spectrogram revealing the flag
+

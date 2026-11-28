@@ -27,20 +27,21 @@ The circuit splits the 6 bits into two 3-bit weighted summing banks and combines
 
 ## Output & Verification
 
-From [`Q2_template.log`](Q2_template.log):
+From [`Room_208_Q2.log`](Room_208_Q2.log):
 - `c0` (code 0): `-1.60000 V`
 - `c32` (code 32): `-7.72 µV` ($\approx 0.000\text{ V}$)
 - `c63` (code 63): `+1.53150 V`
 
 ### Schematic
-![Q2 Schematic](<Assets/Screenshot 2026-11-28 at 13.46.59.png>)
+![Q2 Schematic](Assets/Room_208_Q2_schematic.png)
 
 ### Output Waveform (`V(out)`)
-![Q2 Output Staircase](<Assets/Screenshot 2026-11-28 at 13.53.32.png>)
+![Q2 Output Staircase](Room_208_Q2.png)
 
 ---
 
 ## Files Included
-- [`Q2_template.asc`](Q2_template.asc) — LTspice schematic
-- [`Q2_template.log`](Q2_template.log), [`Q2_template.net`](Q2_template.net), [`Q2_template.raw`](Q2_template.raw), [`Q2_template.op.raw`](Q2_template.op.raw), [`Q2_template.db`](Q2_template.db) — Simulation output files
+- [`Room_208_Q2.asc`](Room_208_Q2.asc) — LTspice schematic
+- [`Room_208_Q2.png`](Room_208_Q2.png) — Output staircase screenshot
+- [`Room_208_Q2.log`](Room_208_Q2.log), [`Room_208_Q2.net`](Room_208_Q2.net), [`Room_208_Q2.raw`](Room_208_Q2.raw), [`Room_208_Q2.op.raw`](Room_208_Q2.op.raw), [`Room_208_Q2.db`](Room_208_Q2.db) — Simulation output files
 - [`Q2_problem_statement.pdf`](Q2_problem_statement.pdf), [`Q2_block_diagram.png`](Q2_block_diagram.png), [`Q2_target_output.png`](Q2_target_output.png) — Reference specifications

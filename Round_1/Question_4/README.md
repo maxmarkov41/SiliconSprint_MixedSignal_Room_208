@@ -10,7 +10,7 @@ Build the DAC + comparator judge block inside the provided 6-bit Successive Appr
 
 ## Circuit Design & Technical Details
 
-The judge circuit in [`Q4_template.asc`](Q4_template.asc) uses 3 `UniversalOpAmp2` op-amps (`U1`, `U2`, `U3`) and standard E24 resistors:
+The judge circuit in [`Room_208_Q4.asc`](Room_208_Q4.asc) uses 3 `UniversalOpAmp2` op-amps (`U1`, `U2`, `U3`) and standard E24 resistors:
 
 1. **Guess DAC Summing Stage (`U1`):**
    - Binary-weighted inverting summer with `10 kΩ` feedback (`R2`) and E24 resistor networks on `G0–G5`:
@@ -36,5 +36,6 @@ The judge circuit in [`Q4_template.asc`](Q4_template.asc) uses 3 `UniversalOpAmp
 ---
 
 ## Files Included
-- [`Q4_template.asc`](Q4_template.asc) — LTspice schematic with SAR brain test bench and judge circuit
+- [`Room_208_Q4.asc`](Room_208_Q4.asc) — LTspice schematic with SAR brain test bench and judge circuit
 - [`Q4_problem_statement.pdf`](Q4_problem_statement.pdf), [`Q4_block_diagram.png`](Q4_block_diagram.png), [`Q4_target_output.png`](Q4_target_output.png) — Reference specifications
+

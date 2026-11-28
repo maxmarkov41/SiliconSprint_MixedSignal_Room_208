@@ -18,7 +18,7 @@ In [`Room_208_hex_painter.asc`](Room_208_hex_painter.asc):
 ---
 
 ## Output Screenshot (`V(outy)` vs `V(outx)`)
-![Hex Painter XY Output](<Assets/Screenshot 2026-11-28 at 02.46.20.png>)
+![Hex Painter XY Output](Room_208_hex_painter.png)
 
 ---
 
@@ -26,4 +26,5 @@ In [`Room_208_hex_painter.asc`](Room_208_hex_painter.asc):
 - [`Room_208_hex_painter.asc`](Room_208_hex_painter.asc) — LTspice schematic with dual 4-bit DACs
 - [`x.hex`](x.hex), [`y.hex`](y.hex), [`x_d0.txt`](x_d0.txt)–[`x_d3.txt`](x_d3.txt), [`y_d0.txt`](y_d0.txt)–[`y_d3.txt`](y_d3.txt) — Challenge PWL bit-stream inputs
 - [`README.txt`](README.txt) — Original challenge instructions
-- [`Assets/Screenshot 2026-11-28 at 02.46.20.png`](<Assets/Screenshot 2026-11-28 at 02.46.20.png>) — XY plot output
+- [`Room_208_hex_painter.png`](Room_208_hex_painter.png) — XY plot output
+
