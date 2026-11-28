@@ -1,31 +1,52 @@
-# Silicon Sprint: Mixed Signal Design Track
+# Silicon Sprint: Mixed Signal Design Track — Team Room 208
 
-Welcome to the **Mixed Signal Design Track** of **Silicon Sprint**. Please ensure you have the required software installed before starting the problem statements.
-
----
-
-##  Required Tools & Installation
-
-Participants will need the following tools installed on their machines:
-- **LTspice** (by Analog Devices)
-- **Audacity**
-
-### Setup Instructions
-
-1. **LTspice**
-   - Search for **LTspice (by Analog Devices)** on Google.
-   - Open the official Analog Devices download page and select the installer matching your operating system (Windows / macOS).
-   - Run the downloaded file and follow the step-by-step installation prompts.
-
-2. **Audacity**
-   - Search for **Audacity** on Google.
-   - Open the official Audacity download page and select the installer matching your operating system (Windows / macOS / Linux).
-   - Run the downloaded file and follow the step-by-step installation prompts.
+Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across **Round 1** and **Round 2**, organized by round and attempted question.
 
 ---
 
-##  Submission Guidelines
+## Repository Structure
 
-> **Important:** The expected deliverables for each problem are specified inside their respective **Question PDFs**. 
+```text
+.
+├── .gitignore
+├── README.md
+├── Round_1/
+│   ├── Question_1/   # 4-bit DAC
+│   ├── Question_2/   # 6-bit Bipolar DAC
+│   ├── Question_3/   # 3-bit Flash ADC
+│   └── Question_4/   # 6-bit SAR ADC
+└── Round_2/
+    ├── Question_1/   # Look Closer (Spectrogram)
+    ├── Question_2/   # Backwards (Audio Reversal)
+    ├── Question_3/   # Hex Painter (Dual 4-bit DAC XY Plot)
+    └── Question_5/   # Bipolar Beacon (6-bit Bipolar DAC Morse Audio)
+```
 
-Please read each question PDF carefully and strictly follow the upload rules mentioned therein when submitting your work in the repository having same format as that of the Questions
+---
+
+## Round 1 — Analog & Mixed-Signal Circuits
+
+| Question | Title | Architecture Summary | Simulation File | Documentation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Question 1** | 4-bit DAC | Binary-weighted inverting summer + unity-gain inverter (2 op-amps, E24 resistors) | [`Q1_template.asc`](Round_1/Question_1/Q1_template.asc) | [README](Round_1/Question_1/README.md) |
+| **Question 2** | 6-bit Bipolar DAC | Two 3-bit weighted-summer banks + VREF offset summing stage (3 op-amps, E24 resistors) | [`Q2_template.asc`](Round_1/Question_2/Q2_template.asc) | [README](Round_1/Question_2/README.md) |
+| **Question 3** | 3-bit Flash ADC | 8× 10 kΩ resistor ladder + 7 open-loop `UniversalOpAmp2` comparators | [`Q3_template.asc`](Round_1/Question_3/Q3_template.asc) | [README](Round_1/Question_3/README.md) |
+| **Question 4** | 6-bit SAR ADC | Binary-weighted guess DAC + level shifter + comparator judge (3 op-amps, E24 resistors) | [`Q4_template.asc`](Round_1/Question_4/Q4_template.asc) | [README](Round_1/Question_4/README.md) |
+
+---
+
+## Round 2 — Analog CTF Challenges
+
+| Question | Challenge | Method / Circuit Used | Flag | Documentation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Question 1** | Look Closer | Spectrogram inspection of `hiss.wav` (2–6 kHz band) | `BV{SP3CTRUM}` | [README](Round_2/Question_1/README.md) |
+| **Question 2** | Backwards | Audio reversal of `voice.wav` in Audacity | `BV{TIME_FLI}` | [README](Round_2/Question_2/README.md) |
+| **Question 3** | Hex Painter | Two Q1 4-bit DACs plotting `V(outy)` vs `V(outx)` | `BV{NEAT_WAVE}` | [README](Round_2/Question_3/README.md) |
+| **Question 5** | Bipolar Beacon | Q2 6-bit bipolar DAC generating `beacon_out.wav` Morse audio | `BV{S1XBIT}` | [README](Round_2/Question_5/README.md) |
+
+---
+
+## Tools Used
+
+- **LTspice** (Analog Devices) for schematic capture and transient simulation (`.asc`, `.raw`, `.op.raw`, `.log`, `.net`, `.plt`).
+- **Audacity** / spectrogram analysis for audio forensics and waveform/spectrogram inspection.

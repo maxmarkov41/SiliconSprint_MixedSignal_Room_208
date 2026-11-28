@@ -1,0 +1,49 @@
+# Operating System files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Antigravity / AI assistant files
+.antigravity/
+.antigravityignore
+.gemini/
+.agent/
+.agents/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# LTspice backup & transient scratch files (simulation outputs like .raw, .log, .net, .plt are kept)
+*.asc.bak
+*.asy.bak
+*.fft
+
+# Audacity temporary & lock files
+*.aup4-wal
+*.aup4-shm
+.audacity-data/
+
+# Python / scripting artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Archives & temporary files
+*.zip
+*.tar.gz
+*.tmp
+*.bak
+*.orig
