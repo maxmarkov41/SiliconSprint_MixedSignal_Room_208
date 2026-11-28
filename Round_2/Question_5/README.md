@@ -23,7 +23,7 @@ Inspecting / listening to [`beacon_out.wav`](beacon_out.wav) reveals Morse code:
 - **Morse:** `- ... / .---- / -..- / ---.. / .. / -`
 - **Decoded Text:** `S1XBIT`
 
-**Recovered Flag:** `BV{S1XBIT}`
+**Recovered Flag:** `BV{S1XBIT}` (stored in [`flag.txt`](flag.txt)).
 
 ---
 
@@ -31,4 +31,5 @@ Inspecting / listening to [`beacon_out.wav`](beacon_out.wav) reveals Morse code:
 - [`Room_208_beacon.asc`](Room_208_beacon.asc) — LTspice schematic with 6-bit bipolar DAC
 - [`beacon_out.wav`](beacon_out.wav) — Generated audio output from LTspice
 - [`b0.txt`](b0.txt)–[`b5.txt`](b5.txt) — Challenge PWL bit-stream inputs
+- [`flag.txt`](flag.txt) — Extracted flag
 - [`README.txt`](README.txt) — Original challenge instructions

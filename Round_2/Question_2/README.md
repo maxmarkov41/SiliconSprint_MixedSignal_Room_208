@@ -12,7 +12,7 @@
 2. Applied **Effect → Reverse** to reverse the audio waveform in time.
 3. Exported the reversed audio as [`rev_voice.wav`](rev_voice.wav) and transcribed the spoken flag into [`flag.txt`](flag.txt).
 
-**Recovered Flag:** `BV{TIME_FLI}`
+**Recovered Flag:** `BV{TIME_FLIP}`
 
 ---
 

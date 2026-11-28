@@ -42,3 +42,4 @@ In [`Room_208_Q5.asc`](Room_208_Q5.asc), 6 `UniversalOpAmp2` op-amps are used ac
 - [`practice.wav`](practice.wav) — Input test audio required by `VSIG`
 - [`Room_208_Q5.log`](Room_208_Q5.log), [`Room_208_Q5.net`](Room_208_Q5.net), [`Room_208_Q5.op.raw`](Room_208_Q5.op.raw), [`Room_208_Q5.plt`](Room_208_Q5.plt) — Simulation output & plot configuration files
 - [`Q5_problem_statement.pdf`](Q5_problem_statement.pdf), [`Q5_block_diagram.png`](Q5_block_diagram.png), [`Q5_target_output.png`](Q5_target_output.png) — Reference specifications
+

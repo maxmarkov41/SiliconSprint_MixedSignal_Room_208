@@ -43,7 +43,7 @@ Repository for **Bits & Volts** (Mixed Signal Design Track) submissions across *
 | Question | Challenge | Method / Circuit Used | Flag | Documentation |
 | :--- | :--- | :--- | :--- | :--- |
 | **Question 1** | Look Closer | Spectrogram inspection of `hiss.wav` (2–6 kHz band) | `BV{SP3CTRUM}` | [README](Round_2/Question_1/README.md) |
-| **Question 2** | Backwards | Audio reversal of `voice.wav` in Audacity | `BV{TIME_FLI}` | [README](Round_2/Question_2/README.md) |
+| **Question 2** | Backwards | Audio reversal of `voice.wav` in Audacity | `BV{TIME_FLIP}` | [README](Round_2/Question_2/README.md) |
 | **Question 3** | Hex Painter | Two Q1 4-bit DACs plotting `V(outy)` vs `V(outx)` | `BV{NEAT_WAVE}` | [README](Round_2/Question_3/README.md) |
 | **Question 4** | Octal Meter | Q3 3-bit Flash ADC decoding `meter.txt` octal ASCII stream | `BV{0CT4L_R34D}` | [README](Round_2/Question_4/README.md) |
 | **Question 5** | Bipolar Beacon | Q2 6-bit bipolar DAC generating `beacon_out.wav` Morse audio | `BV{S1XBIT}` | [README](Round_2/Question_5/README.md) |
