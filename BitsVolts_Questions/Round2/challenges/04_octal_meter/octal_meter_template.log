@@ -1,0 +1,61 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Sanath\Documents\BitsVolts_Questions (3)\BitsVolts_Questions\Round2\challenges\04_octal_meter\octal_meter_template.net
+Start Time: Sat Nov 28 14:10:50 2026
+solver = Normal
+Maximum thread count: 14
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.250 seconds.
+Total iterations: 35336
+
+Files loaded:
+C:\Users\Sanath\Documents\BitsVolts_Questions (3)\BitsVolts_Questions\Round2\challenges\04_octal_meter\octal_meter_template.net
+C:\Users\Sanath\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
+k00: V(digit)=1 at 0.0005
+k01: V(digit)=0 at 0.0015
+k02: V(digit)=2 at 0.0025
+k03: V(digit)=1 at 0.0035
+k04: V(digit)=2 at 0.0045
+k05: V(digit)=6 at 0.0055
+k06: V(digit)=1 at 0.0065
+k07: V(digit)=7 at 0.0075
+k08: V(digit)=3 at 0.0085
+k09: V(digit)=0 at 0.0095
+k10: V(digit)=6 at 0.0105
+k11: V(digit)=0 at 0.0115
+k12: V(digit)=1 at 0.0125
+k13: V(digit)=0 at 0.0135
+k14: V(digit)=3 at 0.0145
+k15: V(digit)=1 at 0.0155
+k16: V(digit)=2 at 0.0165
+k17: V(digit)=4 at 0.0175
+k18: V(digit)=0 at 0.0185
+k19: V(digit)=6 at 0.0195
+k20: V(digit)=4 at 0.0205
+k21: V(digit)=1 at 0.0215
+k22: V(digit)=1 at 0.0225
+k23: V(digit)=4 at 0.0235
+k24: V(digit)=1 at 0.0245
+k25: V(digit)=3 at 0.0255
+k26: V(digit)=7 at 0.0265
+k27: V(digit)=1 at 0.0275
+k28: V(digit)=2 at 0.0285
+k29: V(digit)=2 at 0.0295
+k30: V(digit)=0 at 0.0305
+k31: V(digit)=6 at 0.0315
+k32: V(digit)=3 at 0.0325
+k33: V(digit)=0 at 0.0335
+k34: V(digit)=6 at 0.0345
+k35: V(digit)=4 at 0.0355
+k36: V(digit)=1 at 0.0365
+k37: V(digit)=0 at 0.0375
+k38: V(digit)=4 at 0.0385
+k39: V(digit)=1 at 0.0395
+k40: V(digit)=7 at 0.0405
+k41: V(digit)=5 at 0.0415
